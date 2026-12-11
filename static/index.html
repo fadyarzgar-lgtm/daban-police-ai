@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2d"><title>DABAN POLICE AI</title>
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/static/logo.png">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="toast" class="toast"></div>
+<section id="login" class="login-wrap">
+  <div class="login-card">
+    <img src="/static/logo.png" class="brand-logo" alt="Daban Police emblem">
+    <div class="eyebrow">INTELLIGENT VEHICLE VERIFICATION</div>
+    <h1>DABAN <span>POLICE AI</span></h1>
+    <p class="muted">Secure vehicle identity & inspection platform</p>
+    <label class="language-pick">Interface language
+      <select id="loginLanguage" aria-label="Interface language">
+        <option value="en">English</option><option value="ku">کوردی (سۆرانی)</option><option value="ar">العربية</option>
+      </select>
+    </label>
+    <form id="loginForm">
+      <label>Username<input name="username" autocomplete="username" required placeholder="Enter username"></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="Enter password"></label>
+      <button class="primary full">Sign in securely</button>
+    </form>
+    <small>Demonstration system · fictional data only</small>
+  </div>
+</section>
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <div class="side-brand"><img src="/static/logo.png"><div><b>DABAN POLICE</b><small>AI PLATFORM</small></div></div>
+    <div class="user-chip"><div class="avatar">DP</div><div><b id="sideName">Officer</b><small id="sideRole">Account</small></div></div>
+    <nav id="nav">
+      <button data-page="overview" class="nav-btn active admin-only">▦ <span>Overview</span></button>
+      <button data-page="vehicles" class="nav-btn admin-only">▣ <span>Vehicle Registry</span></button>
+      <button data-page="scanner" class="nav-btn">▧ <span>QR Scanner</span></button>
+      <button data-page="inspection" class="nav-btn">◎ <span>AI Inspection</span></button>
+      <button data-page="history" class="nav-btn">◷ <span>Inspection History</span></button>
+      <button data-page="users" class="nav-btn admin-only">♙ <span>Accounts</span></button>
+      <button data-page="audit" class="nav-btn admin-only">⌁ <span>Audit Log</span></button>
+    </nav>
+    <div class="side-bottom"><div class="online-dot"></div> Demo server connected<button id="logout" class="logout">↪ Sign out</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">DABAN POLICE AI / <span id="crumb">OVERVIEW</span></div><h2 id="pageTitle">Command overview</h2></div><div class="top-right"><select id="appLanguage" aria-label="Interface language" class="lang-select"><option value="en">EN</option><option value="ku">کوردی</option><option value="ar">العربية</option></select><span class="status-pill">● SECURE SYSTEM</span><img src="/static/logo.png" class="top-logo"></div></header>
+    <div id="content" class="content"></div>
+    <footer>© DABAN POLICE AI · College prototype · Not connected to official government systems</footer>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
